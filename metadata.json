@@ -1,0 +1,14 @@
+{
+  "name": "MNA - Modern Chat",
+  "description": "A feature-rich WhatsApp-inspired real-time chat application with media sharing, statuses, and advanced admin controls.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "Real-time Messaging",
+    "Media Sharing",
+    "Status Updates",
+    "Admin Dashboard"
+  ]
+}
